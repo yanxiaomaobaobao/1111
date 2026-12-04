@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="zh-CN" style="--accent: #8b7bff; --accent-2: #34e3b3;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06070b">
+  <meta name="description" content="一台浏览器里的仿真 iPhone 18 Pro：灵动岛、微信、QQ、通讯录、游戏、论坛、主题美化与 API 接口。">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;16&#39; fill=&#39;%230b0d14&#39;/%3E%3Crect x=&#39;16&#39; y=&#39;19&#39; width=&#39;32&#39; height=&#39;10&#39; rx=&#39;5&#39; fill=&#39;%23000&#39; stroke=&#39;%238b7bff&#39; stroke-width=&#39;1.4&#39;/%3E%3Ccircle cx=&#39;42&#39; cy=&#39;24&#39; r=&#39;1.9&#39; fill=&#39;%2334e3b3&#39;/%3E%3Crect x=&#39;18&#39; y=&#39;36&#39; width=&#39;28&#39; height=&#39;14&#39; rx=&#39;3.5&#39; fill=&#39;%231a1d2a&#39;/%3E%3Crect x=&#39;22&#39; y=&#39;40&#39; width=&#39;12&#39; height=&#39;2.2&#39; rx=&#39;1.1&#39; fill=&#39;%238b7bff&#39;/%3E%3Crect x=&#39;22&#39; y=&#39;45&#39; width=&#39;18&#39; height=&#39;2&#39; rx=&#39;1&#39; fill=&#39;%23ffffff&#39; opacity=&#39;.35&#39;/%3E%3C/svg%3E">
+  <title>iPhone 18 Pro · 掌心里的迷你世界</title>
+  <link rel="stylesheet" href="./index_files/styles.css">
+<style data-custom-scope="global"></style><style data-custom-scope="island"></style><style data-custom-scope="wechat"></style><style data-custom-scope="qq"></style><style data-custom-scope="lock"></style></head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__orb ambient__orb--1"></span>
+    <span class="ambient__orb ambient__orb--2"></span>
+    <span class="ambient__orb ambient__orb--3"></span>
+    <span class="ambient__grid"></span>
+    <span class="ambient__noise"></span>
+  </div>
+
+  <main class="stage">
+    <section class="hero" aria-label="产品介绍">
+      <div class="hero__eyebrow">
+        <span class="live-dot"></span>
+        iPhone 18 Pro · 交互原型
+      </div>
+      <h1>把一座<br><em>小世界</em>握在掌心</h1>
+      <p class="hero__lead">
+        灵动岛会呼吸，微信和 QQ 会回消息。换一张壁纸，写一条朋友圈，或者把你的 API 接进来——这台浏览器里的 iPhone，只属于你。
+      </p>
+
+      <div class="hero__themes">
+        <span class="hero__label">换个心情</span>
+        <div class="swatches" id="heroSwatches" role="group" aria-label="快速切换主题"><button type="button" class="swatch is-active" style="--sw:linear-gradient(135deg, #8b7bff, #34e3b3)" data-quick-theme="aurora" aria-label="极光主题" title="极光"></button><button type="button" class="swatch" style="--sw:linear-gradient(135deg, #ff9cba, #ffd3a1)" data-quick-theme="sakura" aria-label="樱花主题" title="樱花"></button><button type="button" class="swatch" style="--sw:linear-gradient(135deg, #36c6ff, #4c5cf0)" data-quick-theme="ocean" aria-label="深海主题" title="深海"></button><button type="button" class="swatch" style="--sw:linear-gradient(135deg, #ffb36b, #ff5e8a)" data-quick-theme="dusk" aria-label="晚霞主题" title="晚霞"></button><button type="button" class="swatch" style="--sw:linear-gradient(135deg, #b8e986, #3ed1a7)" data-quick-theme="moss" aria-label="苔原主题" title="苔原"></button><button type="button" class="swatch" style="--sw:linear-gradient(135deg, #f5efe4, #c9b48e)" data-quick-theme="paper" aria-label="纸白主题" title="纸白"></button></div>
+        <span class="swatches__name" id="heroThemeName">极光</span>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat"><strong>06</strong><span>主题氛围</span></div>
+        <div class="stat"><strong>12</strong><span>可玩应用</span></div>
+        <div class="stat"><strong>01</strong><span>只属于你</span></div>
+      </div>
+
+      <div class="hero__hints">
+        <span><i class="hint-icon">◉</i>点亮灵动岛</span>
+        <span><i class="hint-icon">⌘</i>Esc 返回上一层</span>
+      </div>
+    </section>
+
+    <section class="device-stage" aria-label="仿真 iPhone">
+      <div class="device-glow" aria-hidden="true"></div>
+
+      <div class="device" id="device" data-theme="aurora" data-mode="dark" data-tone="dark" data-wall="aurora" data-status="light" data-hi="light" data-icon="squircle" data-labels="on" data-motion="on" style="--accent: #8b7bff; --accent-2: #34e3b3;">
+        <span class="side-btn side-btn--silent" aria-hidden="true"></span>
+        <span class="side-btn side-btn--vol-up" aria-hidden="true"></span>
+        <span class="side-btn side-btn--vol-down" aria-hidden="true"></span>
+        <button class="side-btn side-btn--power" id="powerButton" type="button" aria-label="锁定屏幕" title="锁定屏幕"></button>
+
+        <div class="frame-shine" aria-hidden="true"></div>
+
+        <div class="screen" id="screen">
+          <div class="wallpaper" id="wallpaper" data-wall="dusk" aria-hidden="true"></div>
+          <div class="wallpaper-scrim" aria-hidden="true"></div>
+
+          <header class="statusbar" aria-label="状态栏">
+            <span class="statusbar__time" id="statusTime">13:19</span>
+            <span class="statusbar__icons" aria-hidden="true">
+              <svg class="ic-signal" viewBox="0 0 20 14" fill="currentColor"><rect x="0" y="9" width="3" height="5" rx="1"></rect><rect x="5" y="6" width="3" height="8" rx="1"></rect><rect x="10" y="3" width="3" height="11" rx="1"></rect><rect x="15" y="0" width="3" height="14" rx="1" opacity=".35"></rect></svg>
+              <svg class="ic-wifi" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 5.4a11.5 11.5 0 0 1 15 0"></path><path d="M4.2 8.2a7.8 7.8 0 0 1 9.6 0"></path><path d="M7 10.9a4 4 0 0 1 4 0"></path><circle cx="9" cy="13" r="1.1" fill="currentColor" stroke="none"></circle></svg>
+              <span class="battery"><span class="battery__fill"></span></span>
+            </span>
+          </header>
+
+          <button class="island" id="island" type="button" aria-label="灵动岛" aria-expanded="false" data-mode="idle" data-open="false" data-playing="false"><span class="island__idle"><span class="island__lens"></span></span></button>
+
+          <div class="lock-screen" id="lockScreen" aria-label="锁屏" data-tone="dark" style="">
+    <div class="lock-screen__bg" style="background:radial-gradient(ellipse at 18% 8%, #3345a0 0%, transparent 48%), radial-gradient(ellipse at 90% 82%, #8b3d75 0%, transparent 52%), linear-gradient(155deg, #050817, #0d1734 55%, #16132b)"></div>
+    <div class="lock-screen__scrim"></div>
+    <div class="lock-screen__content">
+      <div class="lock-screen__top">
+        <span class="lock-screen__device">iPhone 18 Pro</span>
+        <span class="lock-screen__lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10" rx="2.4"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg></span>
+      </div>
+      <div class="lock-screen__clock">
+        <div class="lock-screen__date" data-lock-date="">12月3日 星期四</div>
+        <div class="lock-screen__time" data-lock-time="">13:19</div>
+      </div>
+      <div class="lock-screen__spacer"></div>
+      <div class="lock-screen__signature">愿你对世界永远好奇。</div>
+      <button type="button" class="lock-screen__unlock" data-action="unlock-phone" aria-label="上滑解锁">
+        <span>上滑解锁</span>
+        <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m0 0-7 7m7-7 7 7"></path></svg></i>
+      </button>
+    </div></div>
+
+          <div class="view" id="view"><section class="screen-view home-shell no-anim"><div class="home-view">
+    <div class="home-head">
+      <div>
+        <button type="button" class="home-greeting home-greeting--button" data-action="open-identities" title="切换身份">
+          <span class="avatar avatar--square " style="--size:18px;--radius:8px;--bg:linear-gradient(135deg, #8b7bff, #33e5b0)">顾</span>
+          <span>中午好，清和</span>
+          <i class="home-greeting__swap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" stroke-width="1.9"></path></svg></i>
+        </button>
+        <div class="home-time" data-home-time="">13:19</div>
+        <div class="home-date"><span data-home-date="">12月3日 星期四</span><span style="opacity:.45">·</span><span>上海</span></div>
+      </div>
+      <div class="weather-pill" aria-label="天气">
+        <span class="weather-pill__icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 18h10.2a4.3 4.3 0 0 0 .4-8.6A6 6 0 0 0 6.3 10 4 4 0 0 0 7 18Z" opacity=".92"></path></svg></span>
+        <div class="weather-pill__copy"><strong>18°</strong><span>多云</span></div>
+      </div>
+    </div>
+
+    <div class="home-widget " data-action="island-music" data-tone="dark" role="button" tabindex="0" aria-label="打开音乐播放器">
+    <div class="music-art" data-music-art="" style="--art:linear-gradient(135deg, #7c5cff, #2fe0b0)"></div>
+    <div class="music-copy">
+      <small>正在播放</small>
+      <strong data-music-title="">Late Night Drive</strong>
+      <em data-music-artist="">Nova Lane</em>
+      <span class="music-wave" aria-hidden="true"><i style="--h:6px;--d:-0.00s"></i><i style="--h:11px;--d:-0.09s"></i><i style="--h:8px;--d:-0.18s"></i><i style="--h:14px;--d:-0.27s"></i><i style="--h:9px;--d:-0.36s"></i><i style="--h:12px;--d:-0.45s"></i><i style="--h:7px;--d:-0.54s"></i><i style="--h:13px;--d:-0.63s"></i><i style="--h:6px;--d:-0.72s"></i><i style="--h:10px;--d:-0.81s"></i></span>
+    </div>
+    <div class="music-actions">
+      <button type="button" class="music-btn" data-action="music-next" aria-label="下一首"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.5 6.4v11.2c0 .9 1 1.4 1.7.9l7.8-5.8V18a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v5.3L7.2 5.5c-.7-.5-1.7 0-1.7.9Z"></path></svg></button>
+      <button type="button" class="music-btn music-btn--play" data-action="music-toggle" aria-label="播放或暂停" data-music-playbtn=""><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 5.8c0-.9 1-1.4 1.7-.9l8.5 6.2c.6.5.6 1.4 0 1.8l-8.5 6.2c-.7.5-1.7 0-1.7-.9V5.8Z"></path></svg></button>
+    </div>
+  </div>
+
+    <div class="home-grid">
+      <button class="app-icon " data-action="open-app" data-app="wechat" aria-label="微信">
+    <span class="app-icon__tile icon--wechat">
+      <svg viewBox="0 0 64 64" fill="none">
+    <path d="M27.5 14C16.8 14 8 21.2 8 30.2c0 4.8 2.6 9.1 6.9 12l-1.8 5.9 6.6-3.3c2.1.6 4.4 1 6.8 1 10.8 0 19.5-7.3 19.5-15.5S38.4 14 27.5 14Z" fill="#fff"></path>
+    <path d="M43.7 27.6c-8.2 0-14.9 5.7-14.9 12.8s6.7 12.8 14.9 12.8c1.9 0 3.8-.3 5.5-1l5.9 2.9-1.5-5.2c3.6-2.4 5.8-6.1 5.8-9.5 0-7.1-6.6-12.8-14.8-12.8Z" fill="#fff" opacity=".94"></path>
+    <circle cx="20.4" cy="26.6" r="2.3" fill="#08b45b"></circle><circle cx="33" cy="26.6" r="2.3" fill="#08b45b"></circle>
+    <circle cx="37" cy="36.2" r="1.9" fill="#08b45b"></circle><circle cx="49.3" cy="36.2" r="1.9" fill="#08b45b"></circle>
+  </svg>
+      <i class="app-badge">3</i>
+      
+    </span>
+    <span class="app-icon__label">微信</span>
+  </button><button class="app-icon " data-action="open-app" data-app="qq" aria-label="QQ">
+    <span class="app-icon__tile icon--qq">
+      <svg viewBox="0 0 64 64">
+    <path d="M32 7c-7.4 0-12.8 5.6-12.8 13.1 0 1.7.3 3.4.8 4.9-4.2 4.9-7.6 10.8-7.6 16.9C12.4 49.7 21.1 55 32 55s19.6-5.3 19.6-13.1c0-6.1-3.4-12-7.6-16.9.5-1.5.8-3.2.8-4.9C44.8 12.6 39.4 7 32 7Z" fill="#0a1829"></path>
+    <ellipse cx="32" cy="40.5" rx="11.2" ry="14" fill="#fff"></ellipse>
+    <ellipse cx="26.4" cy="17.8" rx="3.1" ry="4.4" fill="#fff"></ellipse><ellipse cx="37.6" cy="17.8" rx="3.1" ry="4.4" fill="#fff"></ellipse>
+    <circle cx="27.2" cy="18.7" r="1.5" fill="#0a1829"></circle><circle cx="36.8" cy="18.7" r="1.5" fill="#0a1829"></circle>
+    <path d="M28.3 23.8c1.4-1.1 6-1.1 7.4 0 .9.8-.4 3.1-3.7 3.1s-4.6-2.3-3.7-3.1Z" fill="#ffb02e"></path>
+    <path d="M20.6 30.1c7.3 3.5 15.5 3.5 22.8 0" stroke="#ff5252" stroke-width="4.2" stroke-linecap="round"></path>
+    <path d="M21.7 44.1c-3 1-5.5 3.2-5.5 5.4 0 2 2.2 3.5 5.4 3.5 2 0 3.8-.5 5-1.3l-4.9-7.6ZM42.3 44.1c3 1 5.5 3.2 5.5 5.4 0 2-2.2 3.5-5.4 3.5-2 0-3.8-.5-5-1.3l4.9-7.6Z" fill="#ffb02e"></path>
+  </svg>
+      <i class="app-badge">7</i>
+      
+    </span>
+    <span class="app-icon__label">QQ</span>
+  </button><button class="app-icon " data-action="open-app" data-app="contacts" aria-label="通讯录">
+    <span class="app-icon__tile icon--contacts">
+      <svg viewBox="0 0 64 64">
+    <rect x="13" y="8" width="40" height="48" rx="7" fill="#fff" opacity=".92"></rect>
+    <rect x="13" y="8" width="8" height="48" rx="3" fill="#c3c7d0"></rect>
+    <circle cx="35.5" cy="24" r="7" fill="#7d8492"></circle>
+    <path d="M24.5 44.5c1.5-8 6-12 11.4-12s10 4 11.4 12" fill="#7d8492"></path>
+    <path d="M11.5 19h5M11.5 27h5M11.5 35h5M11.5 43h5" stroke="#9299a7" stroke-width="2" stroke-linecap="round"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">通讯录</span>
+  </button><button class="app-icon " data-action="open-app" data-app="forum" aria-label="论坛">
+    <span class="app-icon__tile icon--forum">
+      <svg viewBox="0 0 64 64">
+    <path d="M10 17.5a5.5 5.5 0 0 1 5.5-5.5h33a5.5 5.5 0 0 1 5.5 5.5V38a5.5 5.5 0 0 1-5.5 5.5H31L21 52v-8.5h-5.5A5.5 5.5 0 0 1 10 38V17.5Z" fill="#fff"></path>
+    <path d="M20.5 21.5h23M20.5 28h23M20.5 34.5h14" stroke="#ff7256" stroke-width="3.2" stroke-linecap="round"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">论坛</span>
+  </button><button class="app-icon " data-action="open-app" data-app="music" aria-label="音乐">
+    <span class="app-icon__tile icon--music">
+      <svg viewBox="0 0 64 64" fill="none">
+    <path d="M23 45V19l23-4v25" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    <circle cx="18" cy="46" r="6" fill="#fff"></circle><circle cx="41" cy="41" r="6" fill="#fff"></circle>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">音乐</span>
+  </button><button class="app-icon " data-action="open-app" data-app="games" aria-label="游戏">
+    <span class="app-icon__tile icon--games">
+      <svg viewBox="0 0 64 64">
+    <path d="M18.5 22.5h27c7.3 0 11.5 8.2 11.5 15.2s-4.3 10.3-9.4 10.3c-3.6 0-6.2-2-8.8-4.2H25.2C22.6 46 20 48 16.4 48c-5.1 0-9.4-3.3-9.4-10.3s4.2-15.2 11.5-15.2Z" fill="#fff"></path>
+    <path d="M22 29.5v10M17 34.5h10" stroke="#7b5cff" stroke-width="3.8" stroke-linecap="round"></path>
+    <circle cx="42.5" cy="31" r="3.2" fill="#ff5e9a"></circle><circle cx="49" cy="37" r="3.2" fill="#ffb15a"></circle>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">游戏</span>
+  </button><button class="app-icon " data-action="open-app" data-app="wallet" aria-label="钱包">
+    <span class="app-icon__tile icon--wallet">
+      <svg viewBox="0 0 64 64" fill="none">
+    <rect x="8" y="16" width="48" height="34" rx="8" fill="#fff" opacity=".95"></rect>
+    <path d="M8 24h48" stroke="#0f8a6a" stroke-width="3" opacity=".4"></path>
+    <rect x="35" y="30" width="21" height="13" rx="5" fill="#0f8a6a" opacity=".2"></rect>
+    <circle cx="46" cy="36.5" r="3.2" fill="#0f8a6a"></circle>
+    <path d="M18 33h11M18 40h7" stroke="#0f8a6a" stroke-width="3" stroke-linecap="round"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">钱包</span>
+  </button><button class="app-icon " data-action="open-app" data-app="study" aria-label="学习">
+    <span class="app-icon__tile icon--study">
+      <svg viewBox="0 0 64 64" fill="none">
+    <path d="M12 15c7-3 13-2 20 2v33c-7-4-13-5-20-2V15Z" fill="#fff" opacity=".96"></path>
+    <path d="M52 15c-7-3-13-2-20 2v33c7-4 13-5 20-2V15Z" fill="#fff" opacity=".82"></path>
+    <path d="M32 18v32" stroke="#5864e8" stroke-width="2" opacity=".4"></path>
+    <path d="m44 8 2.2 5.8L52 16l-5.8 2.2L44 24l-2.2-5.8L36 16l5.8-2.2L44 8Z" fill="#ffd477"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">学习</span>
+  </button><button class="app-icon " data-action="open-app" data-app="worldbook" aria-label="世界书">
+    <span class="app-icon__tile icon--worldbook">
+      <svg viewBox="0 0 64 64" fill="none">
+    <circle cx="32" cy="32" r="24" stroke="#fff" stroke-width="2" opacity=".28"></circle>
+    <circle cx="32" cy="32" r="17" stroke="#fff" stroke-width="1.2" opacity=".22"></circle>
+    <path d="M18 22c7-2 12-1 17 2v22c-5-3-10-4-17-2V22Z" fill="#fff" opacity=".95"></path>
+    <path d="M46 22c-5-2-10-1-11 0v24c4-2 7-3 11-2V22Z" fill="#fff" opacity=".75"></path>
+    <circle cx="25" cy="30" r="2.4" fill="#c07a2c"></circle><circle cx="25" cy="37" r="1.7" fill="#c07a2c"></circle>
+    <path d="M32 9v6M32 49v6M9 32h6M49 32h6" stroke="#ffe0a3" stroke-width="2" stroke-linecap="round"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">世界书</span>
+  </button><button class="app-icon " data-action="open-app" data-app="profile" aria-label="个人信息">
+    <span class="app-icon__tile icon--profile">
+      <svg viewBox="0 0 64 64">
+    <rect x="8" y="15" width="48" height="34" rx="7" fill="#fff"></rect>
+    <circle cx="23" cy="29" r="5.5" fill="#3d8bf2"></circle>
+    <path d="M13.5 43c1.2-6 4.7-9.2 9.5-9.2s8.3 3.2 9.5 9.2" fill="#3d8bf2"></path>
+    <path d="M38.5 25.5h10.5M38.5 32h10.5M38.5 38.5h6.5" stroke="#8fb7e6" stroke-width="2.6" stroke-linecap="round"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">个人信息</span>
+  </button><button class="app-icon " data-action="open-app" data-app="beautify" aria-label="美化">
+    <span class="app-icon__tile icon--beautify">
+      <svg viewBox="0 0 64 64">
+    <path d="m32 8 4.2 12.3L49 24.5l-12.8 4.2L32 41l-4.2-12.3L15 24.5l12.8-4.2L32 8Z" fill="#fff"></path>
+    <path d="m47 33 2.4 7 7 2.4-7 2.4-2.4 7-2.4-7-7-2.4 7-2.4 2.4-7Z" fill="#fff" opacity=".82"></path>
+    <path d="m16 36 1.9 5.6L23.5 43.5l-5.6 1.9L16 51l-1.9-5.6L8.5 43.5l5.6-1.9L16 36Z" fill="#fff" opacity=".62"></path>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">美化</span>
+  </button><button class="app-icon " data-action="open-app" data-app="api" aria-label="API 接口">
+    <span class="app-icon__tile icon--api">
+      <svg viewBox="0 0 64 64">
+    <path d="M22 20 11 32l11 12M42 20l11 12-11 12M36 14l-8 36" stroke="#7ee7d0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+    <circle cx="32" cy="32" r="4.2" fill="#fff"></circle>
+  </svg>
+      
+      
+    </span>
+    <span class="app-icon__label">API 接口</span>
+  </button>
+    </div>
+
+    <div class="home-quote">
+      <p>“把日子过成诗，把诗写进代码。”</p>
+      <span>顾清和 · 今日手记</span>
+    </div>
+
+    <div class="home-bottom">
+      <button type="button" class="home-search" data-action="open-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.4-3.4"></path></svg><span>搜索 App 与功能</span>
+      </button>
+      <div class="home-pager" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </div>
+  </section></div>
+
+          <button class="home-indicator" id="homeIndicator" type="button" aria-label="返回主屏幕" title="返回主屏幕"></button>
+
+          <button class="float-ball" id="floatBall" type="button" aria-label="共演悬浮球" title="线上 / 线下共演">
+            <span class="float-ball__core">◍</span>
+            <span class="float-ball__mode" id="floatBallMode">线上</span>
+          </button>
+
+          <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+          <div class="sheet-layer" id="sheetLayer"></div>
+          <div class="screen-glare" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="device-caption">
+        <span class="caption-dot"></span>
+        <span>LIVE DEMO · 所有修改保存在本机浏览器</span>
+      </div>
+    </section>
+  </main>
+
+  <audio id="audioEngine" preload="metadata"></audio>
+  <script src="./index_files/app.js"></script>
+
+
+</body></html>
